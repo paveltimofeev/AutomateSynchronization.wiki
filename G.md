@@ -1,3 +1,4 @@
+<!--
 login:  http://  /index.php?page=account&s=login&code=00
 inbox:  http://  /index.php?page=gmail&s=home
 upload: http://  /index.php?page=post&s=add
@@ -14,3 +15,4 @@ title.value should be unique, can be achieved by adding to url '?z=<random>'
   <input type="radio"  name="rating" value="s">Safe
   <input type="submit" name="submit" value="Upload">
 </form>
+-->
